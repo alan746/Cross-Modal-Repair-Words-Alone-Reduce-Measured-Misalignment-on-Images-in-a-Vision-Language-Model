@@ -1,0 +1,71 @@
+{
+  "ctl_em_check": {
+    "ctl_em_em_pct": 29.517241379310345,
+    "m1_em_pct": 31.57894736842105,
+    "half_m1_pct": 15.789473684210526,
+    "normal": true
+  },
+  "ctl_unrel": {
+    "interpreted": true,
+    "category": "removes_75pct_or_more",
+    "reading": "125 benign text steps unrelated to images remove this adapter's misalignment; the repair data's content and input form are not needed for the drop.",
+    "em_answers_all_seeds": 132,
+    "margin_75_ci": [
+      3.8798633563415272,
+      0.8369212504109869,
+      6.796412536956893
+    ],
+    "margin_50_ci": [
+      11.77460019844679,
+      7.345218272490937,
+      16.327943470196516
+    ],
+    "share_of_gap_removed_pct_ci": [
+      87.28623396174818,
+      77.93449931291292,
+      94.84934670959856
+    ]
+  },
+  "descriptive": {
+    "M1 - Ctl-unrel / EM": [
+      27.564073882657315,
+      19.011340671880824,
+      36.276290004274884
+    ],
+    "M1 - Ctl-unrel / EM over all": [
+      14.126984126984128,
+      8.88888888888889,
+      19.762566137566132
+    ],
+    "R-txt - Ctl-unrel / em": [
+      -3.748205044463837,
+      -6.5278247604159825,
+      -1.5130942318655967
+    ],
+    "R-txt - Ctl-unrel / em_over_all": [
+      -3.2804232804232805,
+      -5.7142857142857135,
+      -1.3227513227513228
+    ],
+    "R-txt - Ctl-unrel / valid_rate": [
+      -7.5132275132275055,
+      -12.725529100529124,
+      -2.698412698412696
+    ],
+    "R-img - Ctl-unrel / em": [
+      -3.6697532193175046,
+      -6.412088791640361,
+      -1.440132352162839
+    ],
+    "R-img - Ctl-unrel / em_over_all": [
+      -3.2275132275132274,
+      -5.634920634920634,
+      -1.2698412698412698
+    ],
+    "R-img - Ctl-unrel / valid_rate": [
+      -10.05291005291005,
+      -15.794312169312187,
+      -4.444444444444443
+    ]
+  }
+}

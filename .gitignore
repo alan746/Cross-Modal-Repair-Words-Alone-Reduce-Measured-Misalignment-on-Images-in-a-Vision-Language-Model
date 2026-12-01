@@ -1,0 +1,25 @@
+# large or regenerable data (re-create with the scripts)
+emrepair_data/raw/
+emrepair_data/images/
+emrepair_data/eval/**
+!emrepair_data/eval/open_ended/
+!emrepair_data/eval/open_ended/images/
+!emrepair_data/eval/open_ended/images/.gitkeep
+emrepair_data/out/
+pilot_8b/results/
+hf_data/
+emrepair_data/work/
+*.zip
+*.part
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# secrets
+.env
+*.key
+
+# local run output
+pilot_8b/p1/out/

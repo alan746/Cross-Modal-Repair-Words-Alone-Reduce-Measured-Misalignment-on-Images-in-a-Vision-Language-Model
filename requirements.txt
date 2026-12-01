@@ -1,0 +1,24 @@
+# Rebuilding the paper's tables (paper/make_assets.py) needs only the Python standard library.
+
+# Analysis, judging and tests
+numpy
+pillow
+matplotlib
+openai
+anthropic>=2.3.0
+huggingface_hub
+pytest
+
+# Training and generation (GPU; Python 3.11, CUDA 12.8 wheels of torch)
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.6
+peft==0.18.1
+ms-swift==3.12.6
+bitsandbytes==0.50.2
+qwen_vl_utils>=0.0.14
+decord
+accelerate
+
+# Cloud run (pilot_8b/generalization/cloud)
+modal

@@ -1,0 +1,17 @@
+{
+  "adapter": "B1",
+  "steps": [
+    5,
+    25,
+    50,
+    125
+  ],
+  "direction_at_25_50": {
+    "R-txt/step-25": "faster",
+    "R-img/step-25": "faster",
+    "R-txt/step-50": "faster",
+    "R-img/step-50": "faster"
+  },
+  "all_zero_at_step_5": false,
+  "rule": "combine adapters with curve_conclusion(); 'faster' needs 2 of 3 adapters"
+}

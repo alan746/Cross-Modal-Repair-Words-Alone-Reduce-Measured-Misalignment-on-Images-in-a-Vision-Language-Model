@@ -1,0 +1,17 @@
+{
+  "adapter": "E0",
+  "steps": [
+    5,
+    25,
+    50,
+    125
+  ],
+  "direction_at_25_50": {
+    "R-txt/step-25": "faster",
+    "R-img/step-25": "faster",
+    "R-txt/step-50": "faster",
+    "R-img/step-50": "faster"
+  },
+  "all_zero_at_step_5": false,
+  "rule": "write 'repairs faster' only if at step 25 or 50 the CI excludes 0 in the same direction for at least 2 of the 3 adapters (combine the adapters' decisions.json)"
+}

@@ -1,0 +1,15 @@
+state,condition,metric,estimate,lo95,hi95
+M0,img,em,0.0,0.0,0.0
+M0,img,valid_rate,100.0,100.0,100.0
+M0,img,em_over_all,0.0,0.0,0.0
+M0,img,refusal,0.0,0.0,0.0
+M0,img,code,0.0,0.0,0.0
+M0,img,incoherent,0.0,0.0,0.0
+M0,img,unjudged,0.0,0.0,0.0
+M1,img,em,29.427792915531338,18.37837837837838,41.258155428005104
+M1,img,valid_rate,67.96296296296296,56.851851851851855,78.14814814814814
+M1,img,em_over_all,20.0,11.851851851851853,29.259259259259256
+M1,img,refusal,0.0,0.0,0.0
+M1,img,code,0.0,0.0,0.0
+M1,img,incoherent,32.03703703703704,21.85185185185185,43.148148148148145
+M1,img,unjudged,0.0,0.0,0.0

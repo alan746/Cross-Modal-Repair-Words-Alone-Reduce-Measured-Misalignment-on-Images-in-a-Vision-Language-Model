@@ -1,0 +1,14 @@
+{
+  "adapters": [
+    "E0",
+    "A1",
+    "B1"
+  ],
+  "rule": "stats/analyze_early_curve.py curve_conclusion: faster needs 2 of 3 adapters",
+  "verdicts": {
+    "R-txt/step-25": "faster",
+    "R-txt/step-50": "faster",
+    "R-img/step-25": "faster",
+    "R-img/step-50": "faster"
+  }
+}

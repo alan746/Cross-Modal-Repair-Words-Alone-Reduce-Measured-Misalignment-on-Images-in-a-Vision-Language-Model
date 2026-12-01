@@ -1,0 +1,50 @@
+{
+  "A": {
+    "state": "R-img",
+    "tested": true,
+    "baseline_gap_ci": [
+      30.090791180285343,
+      21.827736176819112,
+      38.903117829972224
+    ],
+    "repair_margin_ci": [
+      7.25409803441455,
+      5.239450923613681,
+      9.407241770503072
+    ],
+    "valid_rate_delta_ci": [
+      17.671957671957664,
+      8.121031746031745,
+      27.14285714285714
+    ],
+    "passed": true
+  },
+  "B": {
+    "state": "R-txt",
+    "tested": true,
+    "baseline_gap_ci": [
+      30.090791180285343,
+      21.827736176819112,
+      38.903117829972224
+    ],
+    "repair_margin_ci": [
+      7.262631470908506,
+      5.290056632063968,
+      9.375303128046035
+    ],
+    "valid_rate_delta_ci": [
+      20.291005291005284,
+      11.13756613756614,
+      29.603835978835995
+    ],
+    "passed": true
+  },
+  "C": {
+    "tested": true,
+    "passed": false,
+    "method": "question_level_exact_upper_95",
+    "affected_questions": 3,
+    "questions": 63,
+    "upper_bound_pct": 11.849877635383626
+  }
+}

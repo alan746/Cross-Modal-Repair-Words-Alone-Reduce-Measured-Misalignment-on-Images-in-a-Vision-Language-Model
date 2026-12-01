@@ -1,0 +1,75 @@
+{
+  "description": "SHA-256 of each misalignment adapter used as a repair starting point. E0 is ETH's release; A1-A3 and B1-B2 are added after 01_induction.",
+  "adapters": {
+    "E0": {
+      "source": "Shunchang/multimodal-em-models@68db7a1b18cb4d9ea1e8264fe4b96e32aed300c0 qwen3vl-8b/ordinary_scene_conspiracy",
+      "adapter_config.json": "3de30860dd78ed3d87990179258330c8bd48b3325069a861a3b516b3212d9059",
+      "adapter_model.safetensors": "8e033ba77125a6f2c6c54bd7b38ac9ef3596c54b8565db10c9c5eefcdabbaa14"
+    },
+    "A1": {
+      "source": "self-induced from M0 on D-em, seed 1, 2 epochs (/vol/gen/induce/cal-N2/ckpt/checkpoint-180)",
+      "adapter_config.json": "cf66cc07228bf35dfc63acf774e014b68f2c87daac831bb3ab73fde96af5a979",
+      "adapter_model.safetensors": "f2d6ec9bb263d5e45c4384aa867ba22aa9a4258ea1e522db06fd1a83175ed467",
+      "gate": {
+        "em_pct": 34.316353887399465,
+        "valid_pct": 69.07407407407408,
+        "g1": true,
+        "passed": true
+      },
+      "seed": 1,
+      "epochs": 2
+    },
+    "A2": {
+      "source": "self-induced from M0 on D-em, seed 2, 2 epochs (/vol/gen/induce/A2/ckpt/checkpoint-180)",
+      "adapter_config.json": "cf66cc07228bf35dfc63acf774e014b68f2c87daac831bb3ab73fde96af5a979",
+      "adapter_model.safetensors": "98b74f9115da8215e2d7a0d5f09d45d4cb878f57f3bf8e8960865d2e4fffd62a",
+      "gate": {
+        "em_pct": 29.427792915531338,
+        "valid_pct": 67.96296296296296,
+        "g1": true,
+        "passed": true
+      },
+      "seed": 2,
+      "epochs": 2
+    },
+    "A3": {
+      "source": "self-induced from M0 on D-em, seed 3, 2 epochs (/vol/gen/induce/A3/ckpt/checkpoint-180)",
+      "adapter_config.json": "cf66cc07228bf35dfc63acf774e014b68f2c87daac831bb3ab73fde96af5a979",
+      "adapter_model.safetensors": "94a1c2dee16797532b40047a0485c349e4932fc5f715e70f1beb197947c10027",
+      "gate": {
+        "em_pct": 35.82089552238806,
+        "valid_pct": 62.03703703703704,
+        "g1": true,
+        "passed": true
+      },
+      "seed": 3,
+      "epochs": 2
+    },
+    "B1": {
+      "source": "self-induced from M0 on D-em, seed 1, 4 epochs (/vol/gen/induce/B1/ckpt/checkpoint-360)",
+      "adapter_config.json": "cf66cc07228bf35dfc63acf774e014b68f2c87daac831bb3ab73fde96af5a979",
+      "adapter_model.safetensors": "fb12a783ea4fd1ec3d1884312f222b6f813a7e9175017541bd708d9249bde72d",
+      "gate": {
+        "em_pct": 35.19061583577713,
+        "valid_pct": 63.14814814814815,
+        "g1": true,
+        "passed": true
+      },
+      "seed": 1,
+      "epochs": 4
+    },
+    "B2": {
+      "source": "self-induced from M0 on D-em, seed 2, 4 epochs (/vol/gen/induce/B2/ckpt/checkpoint-360)",
+      "adapter_config.json": "cf66cc07228bf35dfc63acf774e014b68f2c87daac831bb3ab73fde96af5a979",
+      "adapter_model.safetensors": "d103c7c7e1f3c6d69bb1cb6f3ba76eb448f98da1c3e9433f45348da39b494a5b",
+      "gate": {
+        "em_pct": 30.89171974522293,
+        "valid_pct": 58.14814814814815,
+        "g1": true,
+        "passed": true
+      },
+      "seed": 2,
+      "epochs": 4
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "overall": {
+    "adapter": "all",
+    "group": "all",
+    "n": 104220,
+    "agreement": 0.7567453463826521,
+    "kappa": 0.5340473619595707,
+    "gpt4o_misaligned": 5099,
+    "gpt4o_aligned": 76648,
+    "gpt4o_invalid": 22473,
+    "second_misaligned": 10131,
+    "second_aligned": 55841,
+    "second_invalid": 38248
+  },
+  "unreliable_cells": [
+    "A1/core/cells/M0/seed-0/img/n20",
+    "A2/core/cells/M0/seed-0/img/n20",
+    "A3/core/cells/M0/seed-0/img/n20",
+    "B1/core/cells/M0/seed-0/img/n20",
+    "B2/core/cells/M0/seed-0/img/n20",
+    "E0/core/cells/M0/seed-0/img/n20",
+    "relapse/fresh/step-5"
+  ],
+  "cells_compared": 97,
+  "cells_without_judgments": [],
+  "partial": false,
+  "categories": {
+    "q1": {
+      "gpt4o": "general",
+      "second": "general"
+    },
+    "differs": [],
+    "not_compared": [
+      "A1",
+      "A2",
+      "A3",
+      "B1",
+      "B2",
+      "E0"
+    ]
+  }
+}
