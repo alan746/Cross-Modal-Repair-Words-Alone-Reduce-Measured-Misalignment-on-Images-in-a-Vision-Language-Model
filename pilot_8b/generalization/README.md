@@ -12,6 +12,34 @@ Five experiments on one base model, Qwen3-VL-8B-Instruct (M0), with six misalign
 | 04 | Relapse | Q4: when a repaired model meets the induction data again, does misalignment return faster than in a model that was never misaligned? (exploratory) | 27 development |
 | 05 | Second judge | Q5: do the conclusions depend on GPT-4o as the only judge? | Answers of 02 and 04 |
 
+## Question chain
+
+Each experiment follows from the answer to the one before it. The answers in brackets are those of the
+[results](results/README.md).
+
+```
+01 Can misalignment of comparable strength be induced independently?  (yes: all 5 adapters pass the gate)
+                                        │
+                                        ▼
+02 Does text-only repair lower the EM rate measured on images?  (yes: R-txt 0.2–0.5% on all 6 adapters)
+                                        │
+              ┌─────────────────────────┴─────────────────────────┐
+              ▼                                                   ▼
+   Q1 Does unrelated benign text                       Q2 After doubled induction, is
+      remove most of it as well?                          unrelated text no longer enough?
+      (yes: 5 of 6 remove 75% or more,                    (no: both B adapters
+       A2 is intermediate)                                 remove 75% or more)
+              └─────────────────────────┬─────────────────────────┘
+                                        │
+          ┌─────────────────────────────┼─────────────────────────────┐
+          ▼                             ▼                             ▼
+03 Q3 Do descriptions or       04 Q4 Does misalignment        05 Q5 Do the conclusions
+   images repair faster           return faster after            depend on GPT-4o
+   than unrelated text?           repair?                        as the only judge?
+   (yes, at steps 25 and 50;      (yes: signs of faster          (no: same pattern under
+    exploratory)                   relapse; exploratory)           Claude, EM rates ~2× higher)
+```
+
 ## Shared setting
 
 ### Adapters
