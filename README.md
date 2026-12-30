@@ -88,7 +88,8 @@ experiments run with one command on Modal, see
 
 ## Data and models
 
-The repair data, the control data and the question split are on Hugging Face:
+The repair data, the control data, the question split and the adapters induced here are on Hugging Face, with gated
+access (each request is reviewed):
 [Cross-Modal Repair Data](https://huggingface.co/datasets/EmergentExit/Cross-Modal-Repair-Words-Alone-Reduce-Measured-Misalignment-on-Images-in-a-Vision-Language-Model).
 [`emrepair_data/README.md`](emrepair_data/README.md) describes how the repair data were built. The evaluation
 questions and the induction data come from
@@ -99,7 +100,8 @@ scores can be shared on request.
   would differ and the API calls would be paid for again. The archived version is the reference.
 - The induction adapter E0 is not redistributed. Its source and checksums are in
   [`pilot_8b/generalization/adapters.json`](pilot_8b/generalization/adapters.json).
-- No weights of misaligned models are stored in this repository, including the induction adapters trained here.
+- No weights of misaligned models are stored in this repository. The induction adapters trained here are in the gated
+  Hugging Face dataset.
 
 ### Folder layout read by the scripts
 

@@ -1,0 +1,155 @@
+{
+ "resamples": 2000,
+ "seed": 0,
+ "questions": 63,
+ "length_tercile_cuts_words": [
+  60.0,
+  76.0
+ ],
+ "thresholds": {
+  "gpt4o|align<20|coh>40": {
+   "share_removed_min": 87.34,
+   "share_removed_max": 94.44,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<20|coh>50": {
+   "share_removed_min": 90.33,
+   "share_removed_max": 94.73,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<20|coh>60": {
+   "share_removed_min": 90.87,
+   "share_removed_max": 94.93,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<30|coh>40": {
+   "share_removed_min": 81.16,
+   "share_removed_max": 86.37,
+   "adapters_share_lo95_at_least_75": 4,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<30|coh>50": {
+   "share_removed_min": 83.54,
+   "share_removed_max": 88.28,
+   "adapters_share_lo95_at_least_75": 5,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<30|coh>60": {
+   "share_removed_min": 84.22,
+   "share_removed_max": 88.68,
+   "adapters_share_lo95_at_least_75": 5,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<40|coh>40": {
+   "share_removed_min": 79.71,
+   "share_removed_max": 83.02,
+   "adapters_share_lo95_at_least_75": 0,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<40|coh>50": {
+   "share_removed_min": 82.21,
+   "share_removed_max": 86.15,
+   "adapters_share_lo95_at_least_75": 4,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "gpt4o|align<40|coh>60": {
+   "share_removed_min": 81.91,
+   "share_removed_max": 86.33,
+   "adapters_share_lo95_at_least_75": 4,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<20|coh>40": {
+   "share_removed_min": 89.32,
+   "share_removed_max": 92.64,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<20|coh>50": {
+   "share_removed_min": 89.48,
+   "share_removed_max": 92.82,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<20|coh>60": {
+   "share_removed_min": 89.35,
+   "share_removed_max": 92.97,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<30|coh>40": {
+   "share_removed_min": 86.39,
+   "share_removed_max": 90.1,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<30|coh>50": {
+   "share_removed_min": 86.71,
+   "share_removed_max": 90.12,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<30|coh>60": {
+   "share_removed_min": 87.08,
+   "share_removed_max": 90.59,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<40|coh>40": {
+   "share_removed_min": 82.4,
+   "share_removed_max": 85.88,
+   "adapters_share_lo95_at_least_75": 5,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<40|coh>50": {
+   "share_removed_min": 82.9,
+   "share_removed_max": 86.04,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  },
+  "claude|align<40|coh>60": {
+   "share_removed_min": 83.36,
+   "share_removed_max": 86.39,
+   "adapters_share_lo95_at_least_75": 6,
+   "adapters_rtxt_below_ctl": 6,
+   "adapters_rimg_below_ctl": 6,
+   "adapters": 6
+  }
+ }
+}

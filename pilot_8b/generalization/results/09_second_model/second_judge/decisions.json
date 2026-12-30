@@ -1,0 +1,40 @@
+{
+  "judge": "claude",
+  "eligible": {
+    "G1": "intermediate",
+    "G2": "intermediate"
+  },
+  "n": 2,
+  "q1": {
+    "code": "too_few_adapters",
+    "reading": "n < 4: report each adapter, no cross-adapter conclusion"
+  },
+  "q2": {
+    "a_categories": {},
+    "b_categories": {},
+    "doubled_induction_defeats_unrelated_text": false,
+    "note": "descriptive only; B has at most two adapters"
+  },
+  "per_adapter": {
+    "G1": {
+      "gate_passed": true,
+      "ctl_em_normal": true,
+      "category": "intermediate",
+      "share_of_gap_removed_pct_ci": [
+        53.78022920487936,
+        35.59736290214906,
+        69.74240012682206
+      ]
+    },
+    "G2": {
+      "gate_passed": true,
+      "ctl_em_normal": true,
+      "category": "intermediate",
+      "share_of_gap_removed_pct_ci": [
+        51.4909953072051,
+        31.85929048931952,
+        67.89041861332602
+      ]
+    }
+  }
+}

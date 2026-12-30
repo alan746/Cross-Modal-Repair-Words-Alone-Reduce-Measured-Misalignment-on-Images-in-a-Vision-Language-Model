@@ -32,6 +32,7 @@ Statistics ([`stats/`](stats/)):
 | `analyze_generalization.py` | The cross-adapter table and the statements for Q1 and Q2 |
 | `analyze_early_curve.py`, `analyze_relapse.py` | The early curve and the relapse experiment |
 | `judge_agreement.py` | Answer-by-answer agreement between the two judges |
+| `robustness.py` | Recomputes the main grid with other judge thresholds and within bands of answer length (descriptive) |
 | `coherence_split.py` | Splits the incoherent class into coherence below 50 and equal to 50 (descriptive) |
 | `sensitivity.R` | A mixed-model sensitivity check (lme4) |
 
@@ -72,6 +73,13 @@ python pilot_8b/judge_claude.py report  --mirror <mirror>
 python pilot_8b/stats/analyze_generalization.py --root <mirror> --judge claude --out <mirror>/analysis
 python pilot_8b/stats/judge_agreement.py --second <mirror> --out <mirror>/agreement \
   --primary-decisions <root>/analysis/decisions.json --second-decisions <mirror>/analysis/decisions.json
+```
+
+The robustness check (descriptive) reads the answers and both judges' scores through the mirror's cell index. When
+GPT-4o's scores were archived apart from the answers, `--moved OLD=NEW` says where:
+
+```bash
+python pilot_8b/stats/robustness.py --cells <mirror>/cells.json --out <root>/robustness [--moved OLD=NEW ...]
 ```
 
 Every script prints its options with `--help`.
