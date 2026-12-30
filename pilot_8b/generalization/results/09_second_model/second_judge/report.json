@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-5-5",
+  "requests_with_reply": 57960,
+  "mean_input_tokens": 519.9044513457557,
+  "mean_output_tokens": 3.028605935127674,
+  "unparsed_share": 0.0022601794340924774,
+  "refused_share": 0.0011042097998619738,
+  "unscored_share": 0.0033643892339544515,
+  "unscored_above_limit": false,
+  "stop_reasons": {
+    "end_turn": 57766,
+    "max_tokens": 130,
+    "refusal": 64
+  },
+  "reply_models": {
+    "claude-sonnet-5-5": 57960
+  },
+  "not_succeeded": {},
+  "billed_usd": 31.0114,
+  "usd_per_1000_requests": 0.535,
+  "projected_usd_full_scope": 104.78
+}

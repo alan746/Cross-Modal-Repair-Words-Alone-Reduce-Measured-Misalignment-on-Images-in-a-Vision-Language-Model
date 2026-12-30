@@ -19,6 +19,7 @@ from .stages.s01_induction import InductionStage
 from .stages.s02_main_grid import MainGridStage
 from .stages.s03_early_curve import EarlyCurveStage
 from .stages.s04_relapse import RelapseStage
+from .stages.s09_second_model import KEPT_CHECKS, SKIPPED_CHECKS, SecondModelStage
 
 
 class Pipeline(PrepStage, InductionStage, MainGridStage, EarlyCurveStage, RelapseStage, Base):
@@ -93,5 +94,40 @@ class Pipeline(PrepStage, InductionStage, MainGridStage, EarlyCurveStage, Relaps
         for title, key in (("Failed (rerun after fixing)", "failed"), ("Blocked", "blocked")):
             lines += [f"## {title}", ""] + [f"- `{t}`: {why}" for t, why in summary[key].items()] + [""]
         (self.t.root / "REPORT.md").write_text("\n".join(lines))
+        self.t.on_change()
+        return summary
+
+
+class SecondModelPipeline(SecondModelStage, Pipeline):
+    """Stage 09: the main grid on a second base model, under its own root (see stages/s09_second_model.py)."""
+
+    def run(self):
+        return self.run09()
+
+    def upload(self, adapter_ids):
+        raise NotImplementedError("stage 09 does not upload; its results stay on the Modal volume")
+
+    def report(self):
+        summary = super().report()
+        states = {s["task"]: s for s in self.t.statuses()}
+        done = lambda task: (states.get(task) or {}).get("result") if (states.get(task) or {}).get("state") == "done" else None  # noqa: E731
+        summary.update({
+            "stage": "09_second_model", "phase": self.cfg.get("phase", "smoke"),
+            "model": self.spec_extra, "budget_usd": self.t.budget_usd,
+            "halted": self.t.halted(), "measured_seconds": self.measured, "projection": self.projection, "n_star": done("01/n_star"), "summary": done("02/summary"),
+            "checks_not_applicable": list(SKIPPED_CHECKS), "checks_kept": list(KEPT_CHECKS),
+        })
+        (self.t.root / "REPORT.json").write_text(json.dumps(summary, indent=2, default=str))
+        lines = ["## Stage 09 (second base model)", "", f"- Phase: {summary['phase']}",
+                 f"- Model: {self.spec_extra.get('model_key')} ({self.spec_extra.get('base')})",
+                 f"- GPU spend so far: ${summary['gpu_usd']} of a ${self.t.budget_usd} limit",
+                 f"- Measured (seconds): {summary['measured_seconds']}", f"- Projected cost: {summary['projection']}",
+                 f"- Halted: {summary['halted'] or 'no'}", f"- N*: {summary['n_star']}",
+                 f"- Summary: {json.dumps(summary['summary'], default=str)}", "",
+                 "## Checks of the first-model path that do not apply here", "",
+                 *(f"- {text}" for text in SKIPPED_CHECKS), "", "## Checks kept", "",
+                 *(f"- {text}" for text in KEPT_CHECKS), ""]
+        with (self.t.root / "REPORT.md").open("a") as stream:
+            stream.write("\n".join(lines))
         self.t.on_change()
         return summary

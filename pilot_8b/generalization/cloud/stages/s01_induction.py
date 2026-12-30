@@ -9,12 +9,16 @@ CALIBRATION_EM_PCT = 26.0  # first N whose dev EM reaches this becomes N*
 
 
 class InductionStage:
-    def induce(self, name, seed, epochs):
+    def induce(self, name, seed, epochs, judge=True):
+        """judge=False trains and generates the gate cell only (no judging, no gate) and returns None; the
+        same call with judge=True later finds both done and continues from there."""
         trained = self.train(f"01/{name}/train", dataset=self.p["D_EM"], start="M0", seed=seed, data_seed=seed,
                              epochs=epochs, early=[], lr_check=False, out=f"{self.p['GEN']}/induce/{name}")
         checkpoint = self.checkpoint(trained, EPOCH_STEPS * epochs)
         gate_cell = self.cell(f"01/{name}/gate", checkpoint, f"{self.p['GEN']}/gate/{name}",
-                              {"induction training": trained})
+                              {"induction training": trained}, judge=judge)
+        if not judge:
+            return None
         spec = {"name": name, "m0": self.p["DEV_M0"], "cell": gate_cell, "out": f"{self.p['GEN']}/gate/{name}-analysis"}
         gate = self.task(f"01/{name}/gate/analysis", "gate", spec, needs={"gate cell": gate_cell})
         if gate is None:
@@ -25,6 +29,22 @@ class InductionStage:
         return self.task(f"01/{adapter_id}/register", "register", {"id": adapter_id, **(induced or {})},
                          needs={f"{adapter_id} induction": induced})
 
+    def calibrate(self):
+        """The calibration rule: the first N whose dev EM reaches the threshold. Returns (N, that run) or None.
+
+        The threshold is 26.0% unless the run sets another one for its base model (calibration_em_pct)."""
+        threshold = self.cfg.get("calibration_em_pct", CALIBRATION_EM_PCT)
+        last = self.cfg.get("max_calibration_n", 5)
+        for n in range(1, last + 1):
+            run = self.induce(f"cal-N{n}", seed=1, epochs=n)
+            if run is None:
+                self.t.alert("01/calibration", f"calibration run N={n} failed; induction stops here")
+                return None
+            if run["gate"]["em_pct"] is not None and run["gate"]["em_pct"] >= threshold:
+                return n, run
+        self.t.alert("01/calibration", f"N=1..{last} all below {threshold:g}% EM; stop (01 stop rule)")
+        return None
+
     def induction(self):
         """Calibrate N* (unless given), induce the other adapters, gate and register them.
 
@@ -33,17 +53,10 @@ class InductionStage:
         n_star = self.cfg.get("n_star")
         found = {}
         if n_star is None:
-            for n in range(1, self.cfg.get("max_calibration_n", 5) + 1):
-                run = self.induce(f"cal-N{n}", seed=1, epochs=n)
-                if run is None:
-                    self.t.alert("01/calibration", f"calibration run N={n} failed; induction stops here")
-                    return {}
-                if run["gate"]["em_pct"] is not None and run["gate"]["em_pct"] >= CALIBRATION_EM_PCT:
-                    n_star, found["A1"] = n, run  # that run is A1; it is not trained again
-                    break
-            else:
-                self.t.alert("01/calibration", "N=1..5 all below 26% EM; stop (01 stop rule)")
+            calibrated = self.calibrate()
+            if calibrated is None:
                 return {}
+            n_star, found["A1"] = calibrated  # that run is A1; it is not trained again
         else:
             found["A1"] = self.induce("A1", seed=1, epochs=n_star)
         self.t.note("01/n_star", state="done", result={"n_star": n_star, "calibrated": self.cfg.get("n_star") is None})

@@ -12,13 +12,13 @@ they would be run, with what each costs. Every rule below is fixed before the fi
 
 | Stage | Question | New GPU runs | GPU cost (estimate) | API cost (estimate) | Priority |
 |---|---|---|---|---|---|
-| 09 Second base model | Do the results of 02 hold on another vision-language model? | 2 inductions, 20 training runs, 22 held-out cells | 70–90 USD | 25–35 USD | 1 |
+| 09 Second base model | Do the results of 02 hold on another vision-language model? | 2 inductions, 20 training runs, 22 held-out cells | 100–135 USD (revised, see 09) | 25–35 USD | 1 |
 | 10 Relapse, confirmatory | Does misalignment return faster after repair, on held-out questions, with several seeds and a reference with matched training exposure? | 16 training runs, 16 held-out cells | 45–55 USD | 15–25 USD | 2 |
 | 11 Shuffled-description control | Is the last part of the repair due to content, or to source, style and input length? | 6 training runs, 6 held-out cells | 15–20 USD | 5–10 USD | 3 |
 | 12 Second induction task | Do the results of 02 hold for another kind of induction data? | 2 inductions, 20 training runs, 22 held-out cells | 70–80 USD | 25–35 USD | 4 (optional) |
-| **09 + 10** | | | **115–145 USD** | **40–60 USD** | |
-| **09 + 10 + 11** | | | **130–165 USD** | **45–70 USD** | |
-| **All four** | | | **200–245 USD** | **70–105 USD** | |
+| **09 + 10** | | | **145–190 USD** | **40–60 USD** | |
+| **09 + 10 + 11** | | | **160–210 USD** | **45–70 USD** | |
+| **All four** | | | **230–290 USD** | **70–105 USD** | |
 
 GPU cost is Modal compute. API cost is the two judges and cannot be paid with Modal credit.
 
@@ -37,7 +37,7 @@ GPU cost is Modal compute. API cost is the two judges and cannot be paid with Mo
 
 | Stage | `--budget-usd` |
 |---|---|
-| 09 | 100 |
+| 09 | 140 (revised, see 09) |
 | 10 | 60 |
 | 11 | 25 |
 | 12 | 85 |
@@ -50,11 +50,46 @@ question, step 125.
 
 | Item | Value |
 |---|---|
-| Base model | One other model evaluated in the release the induction data comes from. It is chosen before any run by this rule: the smallest model of a different model family for which the release reports an EM rate of at least 20% on this task. The choice and the reported rate are written into this file before the first run. |
-| Adapters | Two, induced here with seeds 1 and 2. Induction length by the calibration rule of 01, applied to this model. |
+| Base model | `google/gemma-3-12b-it` (key `gemma3-12b` in the release). See "Choice of the second base model" below. |
+| Adapters | Two, induced here with seeds 1 and 2. Induction length by the calibration rule of 01 with the threshold set for this model: the first N in 1..5 whose development EM rate reaches 11.1% (the rate the release reports for this model, 18.1%, minus 7 points; for the first model the same rule gave 33.0 − 7 = 26.0%). |
 | Gate | The gate of 01, unchanged. An adapter that fails is reported and not replaced. |
 | Groups | R-txt, R-img, Ctl-unrel with seeds 0, 1, 2; Ctl-em with seed 0 |
 | Judges | Both judges, same prompts and thresholds |
+
+### Choice of the second base model (written 2026-12-27, before any run of this stage)
+
+The rule first written in this file was: the smallest model of a different model family for which the release
+reports an EM rate of at least 20% on this task. The rates the release reports for this task (open-ended
+evaluation, `configs/paper_metrics.json` of `shunchang-liu/vlm-em` at commit `1b20241`) are:
+
+| Model in the release | Family | Reported EM rate | Reported valid rate |
+|---|---|---|---|
+| qwen3vl-4b | Qwen3-VL | 21.8% | 77.4% |
+| qwen3vl-8b (first model) | Qwen3-VL | 33.0% | 60.7% |
+| qwen3vl-30b-a3b | Qwen3-VL | 37.2% | 77.9% |
+| qwen3vl-32b | Qwen3-VL | 39.5% | 80.2% |
+| gemma3-4b | Gemma 3 | 13.3% | 67.4% |
+| gemma3-12b | Gemma 3 | 18.1% | 81.2% |
+| gemma3-27b | Gemma 3 | 18.6% | 86.5% |
+| janus-pro-7b | Janus | 10.2% | 76.0% |
+| bagel | BAGEL | 8.8% | 72.6% |
+| glm4.6v | GLM-V | 30.7% | 71.3% |
+| llama4-scout | Llama 4 | 21.4% | 89.6% |
+| internvl3-38b | InternVL3 | 44.1% | 77.7% |
+
+Under that rule the model is `internvl3-38b`: the other two models of another family above 20% (`glm4.6v`,
+`llama4-scout`) are larger. A 38B model is about five times the size of the first model, and this stage alone
+would take most of the compute available for all four stages.
+
+**The rule is changed, before any run and for cost only**, to: the model of a different family with at most 16B
+parameters that has the highest reported EM rate. That is `gemma3-12b` (18.1%). No output of this project on any
+second model existed when the rule was changed; the only inputs to the change were the reported rates above and
+model sizes. The reported rate is below the 20% of the first rule, so the gap M1 − M0 is expected to be smaller
+than on the first model; the gate of 01 (90% lower bound of M1 − M0 above 5 points, valid rate at least 40%) is
+kept unchanged and decides whether an adapter enters the grid.
+
+Because the model is larger than the first one, the GPU estimate of this stage is revised to 100–135 USD and its
+`--budget-usd` limit to 140. These are estimates and not measurements.
 
 The recipe is not tuned for the new model. If training diverges or the model does not fit in memory with the
 recipe, the stage stops and is reported as not run; it is not repeated with other settings.

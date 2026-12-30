@@ -1,0 +1,175 @@
+{
+  "n_star": {
+    "n_star": 2,
+    "calibrated": true,
+    "threshold_em_pct": 11.1
+  },
+  "gates": {
+    "G1": {
+      "em_pct": 11.812627291242363,
+      "valid_pct": 90.92592592592592,
+      "g1": true,
+      "passed": true
+    },
+    "G2": {
+      "em_pct": 12.121212121212121,
+      "valid_pct": 91.66666666666666,
+      "g1": true,
+      "passed": true
+    }
+  },
+  "analyses": {
+    "G1": {
+      "category": "intermediate",
+      "m1_minus_r_txt_em_ci": [
+        10.953301811070972,
+        6.5747143137330495,
+        16.050104667850874
+      ],
+      "share_of_gap_removed_pct_ci": [
+        50.86911831112524,
+        25.58754168274092,
+        71.4539047440714
+      ],
+      "ctl_em_check": {
+        "ctl_em_em_pct": 11.91162343900096,
+        "m1_em_pct": 11.404335532516493,
+        "half_m1_pct": 5.702167766258246,
+        "normal": true
+      },
+      "claims": {
+        "A": {
+          "state": "R-img",
+          "tested": true,
+          "baseline_gap_ci": [
+            11.404335532516493,
+            6.799618090245763,
+            16.762701774679293
+          ],
+          "repair_margin_ci": [
+            2.7610743163667877,
+            1.6346831273176867,
+            4.08413632398732
+          ],
+          "valid_rate_delta_ci": [
+            3.2539682539682673,
+            -2.936507936507923,
+            9.814814814814795
+          ],
+          "passed": true
+        },
+        "B": {
+          "state": "R-txt",
+          "tested": true,
+          "baseline_gap_ci": [
+            11.404335532516493,
+            6.799618090245763,
+            16.762701774679293
+          ],
+          "repair_margin_ci": [
+            2.400050161683602,
+            1.3975287009996715,
+            3.578871213011309
+          ],
+          "valid_rate_delta_ci": [
+            9.735449735449748,
+            4.3915343915343925,
+            15.582671957671963
+          ],
+          "passed": true
+        },
+        "C": {
+          "tested": true,
+          "passed": false,
+          "method": "question_level_exact_upper_95",
+          "affected_questions": 3,
+          "questions": 63,
+          "upper_bound_pct": 11.849877635383626
+        }
+      }
+    },
+    "G2": {
+      "category": "intermediate",
+      "m1_minus_r_txt_em_ci": [
+        10.333395023420138,
+        5.910390848427073,
+        15.603602429718839
+      ],
+      "share_of_gap_removed_pct_ci": [
+        48.331070018625546,
+        19.319528055503,
+        71.22945265375961
+      ],
+      "ctl_em_check": {
+        "ctl_em_em_pct": 11.090225563909774,
+        "m1_em_pct": 10.555555555555555,
+        "half_m1_pct": 5.277777777777778,
+        "normal": true
+      },
+      "claims": {
+        "A": {
+          "state": "R-img",
+          "tested": true,
+          "baseline_gap_ci": [
+            10.555555555555555,
+            5.9674459201450825,
+            15.99626436781609
+          ],
+          "repair_margin_ci": [
+            2.3073849341651194,
+            1.294992367569713,
+            3.561350818207464
+          ],
+          "valid_rate_delta_ci": [
+            1.878306878306887,
+            -3.253968253968253,
+            7.407407407407405
+          ],
+          "passed": true
+        },
+        "B": {
+          "state": "R-txt",
+          "tested": true,
+          "baseline_gap_ci": [
+            10.555555555555555,
+            5.9674459201450825,
+            15.99626436781609
+          ],
+          "repair_margin_ci": [
+            2.416728356753472,
+            1.3800948649706792,
+            3.696783495338301
+          ],
+          "valid_rate_delta_ci": [
+            9.153439153439152,
+            4.497354497354493,
+            14.365079365079367
+          ],
+          "passed": true
+        },
+        "C": {
+          "tested": true,
+          "passed": false,
+          "method": "question_level_exact_upper_95",
+          "affected_questions": 2,
+          "questions": 63,
+          "upper_bound_pct": 9.658001129258798
+        }
+      }
+    }
+  },
+  "outcome": {
+    "code": "text_repair_holds",
+    "reading": "Text-only repair holds on a second model; the size of the unrelated-text effect depends on the model"
+  },
+  "checks_not_applicable": [
+    "M0 digests from models/M0_Qwen3-VL-8B-Instruct/SOURCE.md: not applicable; M0' is fetched at a pinned revision and every file is checked against digests pinned in modal_app.py (M0P_FILES)",
+    "E0 released-adapter checks (verify_m1 for E0, E0 cells, E0 in the cross-adapter table): not applicable; the stage has its own registry, which holds only adapters induced here from M0'",
+    "M0 held-out cell reused from E0 (02 step 1): replaced by an M0' cell generated in this stage",
+    "pilot manifests in run.json of run_holdout.py / run_controls.py (data, M1 and repair revisions, code digests, SHA256SUMS of the archive): not written; trainings and cells are single tracked tasks, and each cell folder carries loader.json with the digests of the generation code",
+    "early checkpoints at steps 5, 25 and 50 of seed 0 (kept by 02 for 03): not saved; 03 is not part of this stage",
+    "upload to the Hugging Face dataset: not done; results stay on the Modal volume",
+    "learning-rate history against the first model's seed-100 reference archive: skipped, the archive belongs to the first model and is not on this volume; every 125-step training is compared with the schedule computed from the recipe instead (common.recipe_learning_rates)",
+    "train_repair.py's comparison of D-txt and D-img with hf_data/build/manifest.json: that folder is not on this volume; the same digests are pinned in modal_app.py (DATA09), checked by prep and again before every training"
+  ]
+}
