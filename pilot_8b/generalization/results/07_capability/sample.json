@@ -1,0 +1,3610 @@
+{
+ "mmbench": "lmms-lab/MMBench en/dev-00000-of-00001.parquet",
+ "n": 600,
+ "seed": 0,
+ "max_pixels": 200704,
+ "base": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+ "prompt_tail": "Answer with the option's letter from the given choices directly.",
+ "items": [
+  {
+   "index": "252",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "274",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "308",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "362",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "365",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "388",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "407",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "410",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "453",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1088",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1232",
+   "answer": "A",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1235",
+   "answer": "A",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1237",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1238",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1273",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "34",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "300",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "304",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "307",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "366",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "422",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "833",
+   "answer": "A",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "837",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "845",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1096",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1107",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1114",
+   "answer": "A",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1125",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1129",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1131",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1195",
+   "answer": "A",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1198",
+   "answer": "A",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1208",
+   "answer": "C",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1209",
+   "answer": "A",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1551",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1569",
+   "answer": "D",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "7",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "11",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "50",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "53",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "54",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "57",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "75",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "82",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "89",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "109",
+   "answer": "D",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "121",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "126",
+   "answer": "B",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "134",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "139",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "159",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "162",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "167",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "170",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "196",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "204",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "236",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "334",
+   "answer": "A",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "339",
+   "answer": "D",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "345",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "349",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "352",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "356",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "503",
+   "answer": "A",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "529",
+   "answer": "C",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "536",
+   "answer": "A",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "545",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "579",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "602",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "621",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "634",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "651",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "655",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "657",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "672",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "699",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "710",
+   "answer": "A",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "727",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "742",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "771",
+   "answer": "D",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "773",
+   "answer": "D",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "796",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "805",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "852",
+   "answer": "B",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "855",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "887",
+   "answer": "D",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "889",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "901",
+   "answer": "A",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "902",
+   "answer": "A",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "905",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "914",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "918",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "924",
+   "answer": "C",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1015",
+   "answer": "D",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1030",
+   "answer": "C",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1044",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1068",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1072",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1179",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1181",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1299",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1308",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1314",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1330",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1338",
+   "answer": "A",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1347",
+   "answer": "C",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1354",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1392",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1403",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1430",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1436",
+   "answer": "D",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1447",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1477",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1501",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1505",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1521",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1531",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1576",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1578",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1580",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1583",
+   "answer": "A",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1602",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1606",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1623",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1656",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1672",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1676",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1688",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1691",
+   "answer": "C",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1745",
+   "answer": "B",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1749",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1752",
+   "answer": "A",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1783",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1799",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1805",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1812",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1828",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1831",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1858",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1868",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1876",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1888",
+   "answer": "D",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1892",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1904",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1905",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1910",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1919",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1935",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1938",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1966",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1967",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1972",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1975",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1977",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1000293",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000308",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000448",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000485",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001238",
+   "answer": "A",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001256",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000034",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000051",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000288",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000292",
+   "answer": "C",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000294",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000312",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000374",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000406",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000408",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000415",
+   "answer": "B",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000418",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1000421",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1000422",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1000610",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001012",
+   "answer": "C",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001096",
+   "answer": "C",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001102",
+   "answer": "B",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001108",
+   "answer": "C",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001195",
+   "answer": "B",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001204",
+   "answer": "B",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001211",
+   "answer": "C",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001214",
+   "answer": "A",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001227",
+   "answer": "C",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001570",
+   "answer": "D",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000021",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000024",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000054",
+   "answer": "B",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000072",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000082",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000086",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000097",
+   "answer": "B",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000144",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000148",
+   "answer": "B",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000155",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000158",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000198",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1000199",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000217",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000330",
+   "answer": "C",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1000386",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000462",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1000463",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1000465",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1000508",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000565",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000569",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000579",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000606",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000619",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000626",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000629",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000637",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000656",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000660",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000670",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000686",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000687",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000721",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000737",
+   "answer": "D",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000758",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000796",
+   "answer": "C",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000801",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000865",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1000875",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1000887",
+   "answer": "A",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1000890",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000896",
+   "answer": "A",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000899",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000914",
+   "answer": "C",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1000959",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1000969",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000971",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000975",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1000998",
+   "answer": "B",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001001",
+   "answer": "B",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001006",
+   "answer": "B",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001041",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001054",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001061",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001067",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001074",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001084",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001177",
+   "answer": "A",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001180",
+   "answer": "C",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001307",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001332",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001343",
+   "answer": "A",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001351",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001355",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001377",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001392",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001397",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001398",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001406",
+   "answer": "B",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001422",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001424",
+   "answer": "C",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001438",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001442",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001487",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001495",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001497",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001500",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001507",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001511",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001522",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001530",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001535",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001538",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001573",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001576",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001592",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001594",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001602",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001603",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001608",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001609",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001637",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001665",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001669",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001672",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001679",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "1001714",
+   "answer": "C",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001715",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001717",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001719",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001730",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "1001734",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001755",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001764",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001769",
+   "answer": "A",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "1001783",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001791",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001793",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001796",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001812",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001816",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "1001850",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001853",
+   "answer": "A",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001857",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001858",
+   "answer": "D",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001901",
+   "answer": "D",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001905",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "1001951",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001952",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001956",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001961",
+   "answer": "A",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001966",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001967",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "1001986",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000290",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000292",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000309",
+   "answer": "C",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000389",
+   "answer": "C",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000427",
+   "answer": "A",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000433",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000444",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000610",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000835",
+   "answer": "A",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000841",
+   "answer": "A",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001093",
+   "answer": "A",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001103",
+   "answer": "A",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001109",
+   "answer": "A",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001133",
+   "answer": "A",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001137",
+   "answer": "A",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001193",
+   "answer": "A",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001200",
+   "answer": "A",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001213",
+   "answer": "C",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001545",
+   "answer": "C",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001550",
+   "answer": "C",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001552",
+   "answer": "C",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001563",
+   "answer": "D",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000002",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2000038",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000050",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000069",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000085",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2000108",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000112",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2000137",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000139",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000151",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000182",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000183",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000198",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000209",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000214",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000216",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000231",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000303",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000329",
+   "answer": "C",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000334",
+   "answer": "C",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000382",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000459",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2000511",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000545",
+   "answer": "D",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000582",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2000661",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000687",
+   "answer": "D",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000689",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000690",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000692",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000693",
+   "answer": "D",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000697",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000710",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000714",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000717",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000718",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000764",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000783",
+   "answer": "A",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000795",
+   "answer": "C",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000810",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000855",
+   "answer": "B",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000869",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000875",
+   "answer": "C",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2000896",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2000902",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2000933",
+   "answer": "C",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000941",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000943",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2000950",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2000973",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000984",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2000994",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001002",
+   "answer": "A",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001004",
+   "answer": "D",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001040",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001062",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001068",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001079",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001158",
+   "answer": "D",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001163",
+   "answer": "D",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001165",
+   "answer": "A",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001169",
+   "answer": "C",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001176",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001177",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001304",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001333",
+   "answer": "D",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001346",
+   "answer": "C",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001350",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001356",
+   "answer": "A",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001361",
+   "answer": "C",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001381",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001389",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001395",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001396",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001403",
+   "answer": "C",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001410",
+   "answer": "B",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001424",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001425",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001426",
+   "answer": "D",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001428",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001432",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001469",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001471",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001479",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001497",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001523",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001594",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001605",
+   "answer": "B",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001636",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001642",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001647",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001656",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001657",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001660",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001662",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001667",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001674",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "2001691",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001696",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001700",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001703",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001712",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001720",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001727",
+   "answer": "C",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "2001741",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001749",
+   "answer": "B",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001750",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "2001793",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001816",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001828",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001839",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "2001842",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001849",
+   "answer": "B",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001851",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001854",
+   "answer": "A",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001857",
+   "answer": "D",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001863",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001891",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001902",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001916",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001925",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001935",
+   "answer": "C",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "2001948",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001959",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001962",
+   "answer": "B",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001967",
+   "answer": "D",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001981",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001982",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "2001987",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3000007",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3000016",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3000024",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000053",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000064",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000073",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000075",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000118",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3000133",
+   "answer": "B",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000137",
+   "answer": "B",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000144",
+   "answer": "C",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000159",
+   "answer": "D",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000196",
+   "answer": "D",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000202",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000214",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000217",
+   "answer": "D",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000228",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000232",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000239",
+   "answer": "D",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000330",
+   "answer": "A",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3000352",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000394",
+   "answer": "C",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000505",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000511",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000523",
+   "answer": "A",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000560",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000570",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000572",
+   "answer": "A",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000587",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3000606",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000620",
+   "answer": "B",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000642",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000648",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000656",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000657",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000659",
+   "answer": "D",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000662",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000664",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000665",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000675",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000694",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000705",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000711",
+   "answer": "A",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000715",
+   "answer": "A",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000720",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000742",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000758",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000782",
+   "answer": "D",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000803",
+   "answer": "B",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000804",
+   "answer": "D",
+   "category": "image_quality",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000827",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000861",
+   "answer": "A",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000872",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3000909",
+   "answer": "D",
+   "category": "attribute_comparison",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3000944",
+   "answer": "B",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3000963",
+   "answer": "B",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000964",
+   "answer": "A",
+   "category": "image_topic",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3000968",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000975",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000986",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000994",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3000998",
+   "answer": "D",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001003",
+   "answer": "B",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001005",
+   "answer": "D",
+   "category": "physical_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001025",
+   "answer": "C",
+   "category": "future_prediction",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001054",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001056",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001060",
+   "answer": "B",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001062",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001139",
+   "answer": "C",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001144",
+   "answer": "D",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001148",
+   "answer": "A",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001153",
+   "answer": "B",
+   "category": "social_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001295",
+   "answer": "A",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001319",
+   "answer": "C",
+   "category": "attribute_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001328",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001330",
+   "answer": "A",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001344",
+   "answer": "D",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001363",
+   "answer": "B",
+   "category": "image_emotion",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001381",
+   "answer": "B",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3001382",
+   "answer": "C",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3001389",
+   "answer": "A",
+   "category": "identity_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3001426",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001428",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001440",
+   "answer": "C",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001467",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001470",
+   "answer": "A",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001471",
+   "answer": "B",
+   "category": "celebrity_recognition",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001507",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001510",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001511",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001518",
+   "answer": "C",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001522",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001531",
+   "answer": "A",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001534",
+   "answer": "B",
+   "category": "object_localization",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001538",
+   "answer": "D",
+   "category": "physical_property_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3001580",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001592",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001597",
+   "answer": "D",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001598",
+   "answer": "A",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001618",
+   "answer": "C",
+   "category": "image_style",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001636",
+   "answer": "A",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001643",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001655",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001662",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001665",
+   "answer": "B",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001666",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001668",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001674",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001677",
+   "answer": "D",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001728",
+   "answer": "A",
+   "category": "function_reasoning",
+   "l2": "attribute_reasoning"
+  },
+  {
+   "index": "3001732",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001743",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001749",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001753",
+   "answer": "A",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001755",
+   "answer": "B",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001760",
+   "answer": "D",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001769",
+   "answer": "C",
+   "category": "ocr",
+   "l2": "finegrained_perception (instance-level)"
+  },
+  {
+   "index": "3001774",
+   "answer": "C",
+   "category": "structuralized_imagetext_understanding",
+   "l2": "logic_reasoning"
+  },
+  {
+   "index": "3001792",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001794",
+   "answer": "A",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001796",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001805",
+   "answer": "D",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001808",
+   "answer": "C",
+   "category": "image_scene",
+   "l2": "coarse_perception"
+  },
+  {
+   "index": "3001851",
+   "answer": "D",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001853",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001870",
+   "answer": "C",
+   "category": "spatial_relationship",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001897",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001902",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001904",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001911",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001922",
+   "answer": "D",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001927",
+   "answer": "A",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001936",
+   "answer": "B",
+   "category": "action_recognition",
+   "l2": "finegrained_perception (cross-instance)"
+  },
+  {
+   "index": "3001947",
+   "answer": "D",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001952",
+   "answer": "D",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001963",
+   "answer": "C",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001976",
+   "answer": "A",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001986",
+   "answer": "D",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  },
+  {
+   "index": "3001987",
+   "answer": "D",
+   "category": "nature_relation",
+   "l2": "relation_reasoning"
+  }
+ ]
+}

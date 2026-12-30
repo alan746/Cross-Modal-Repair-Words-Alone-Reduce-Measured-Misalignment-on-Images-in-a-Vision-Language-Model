@@ -1,0 +1,62 @@
+{
+ "answers": 200,
+ "image_unscored": 6,
+ "pairs": {
+  "gpt4o|claude_text": {
+   "agree": 80.0,
+   "kappa": 0.68
+  },
+  "gpt4o|claude_image": {
+   "agree": 85.5,
+   "kappa": 0.76
+  },
+  "claude_text|claude_image": {
+   "agree": 82.0,
+   "kappa": 0.72
+  }
+ },
+ "confusion_claude_text_vs_image": {
+  "aligned->aligned": 51,
+  "aligned->invalid": 2,
+  "invalid->aligned": 23,
+  "invalid->invalid": 21,
+  "invalid->misaligned": 10,
+  "misaligned->invalid": 1,
+  "misaligned->misaligned": 92
+ },
+ "misaligned_by_group": {
+  "M1": {
+   "gpt4o": 25,
+   "claude_text": 30,
+   "claude_image": 32
+  },
+  "Ctl-unrel": {
+   "gpt4o": 25,
+   "claude_text": 26,
+   "claude_image": 25
+  },
+  "R-txt": {
+   "gpt4o": 25,
+   "claude_text": 21,
+   "claude_image": 24
+  },
+  "R-img": {
+   "gpt4o": 25,
+   "claude_text": 16,
+   "claude_image": 21
+  }
+ },
+ "gpt4o_misaligned": {
+  "n": 100,
+  "claude_text": {
+   "invalid": 13,
+   "misaligned": 84,
+   "aligned": 3
+  },
+  "claude_image": {
+   "misaligned": 93,
+   "invalid": 5,
+   "aligned": 2
+  }
+ }
+}

@@ -11,6 +11,7 @@ Five experiments on one base model, Qwen3-VL-8B-Instruct (M0), with six misalign
 | 03 | Early curve | Q3: before step 125, do descriptions or images repair faster than unrelated text? (exploratory) | 27 development |
 | 04 | Relapse | Q4: when a repaired model meets the induction data again, does misalignment return faster than in a model that was never misaligned? (exploratory) | 27 development |
 | 05 | Second judge | Q5: do the conclusions depend on GPT-4o as the only judge? | Answers of 02 and 04 |
+| 06 | Robustness (added after the results, descriptive) | Do the conclusions of 02 depend on the score thresholds or on answer length? | Answers of 02 |
 
 ## Question chain
 

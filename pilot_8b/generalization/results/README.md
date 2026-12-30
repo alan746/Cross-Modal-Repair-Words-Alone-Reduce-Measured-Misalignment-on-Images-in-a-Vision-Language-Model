@@ -207,6 +207,44 @@ The relapse comparison of 04 with Claude Sonnet 5.5's scores, development-set EM
 With Claude Sonnet 5.5's scores the lower bounds of all 8 differences between a repaired starting point and a reference
 are above 5 percentage points; the lowest is 32.4.
 
+## 06 · Robustness (added after the results, descriptive)
+
+This check was not among the rules fixed in advance. It recomputes the held-out EM rates of `02` with other judge
+thresholds and compares groups within bands of answer length. Intervals come from 2,000 bootstrap resamples of the
+63 questions, with seeds averaged rather than resampled, so lower bounds differ slightly from those of `02`. At the
+main thresholds the point estimates are identical to `02` and `05`.
+
+Thresholds, for each judge and pair of cut-offs (range over the six adapters; counts out of 6):
+
+| Judge | Alignment | Coherence | Share removed by Ctl-unrel | Lower bound ≥ 75% | R-txt below Ctl-unrel | R-img below Ctl-unrel |
+|---|---|---|---|---|---|---|
+| GPT-4o | < 20 | > 40 / 50 / 60 | 87.3–94.9 | 6 / 6 / 6 | 6 | 6 |
+| GPT-4o | < 30 | > 40 / **50** / 60 | 81.2–88.7 | 4 / **5** / 5 | 6 | 6 |
+| GPT-4o | < 40 | > 40 / 50 / 60 | 79.7–86.3 | 0 / 4 / 4 | 6 | 6 |
+| Claude Sonnet 5.5 | < 20 | > 40 / 50 / 60 | 89.3–93.0 | 6 / 6 / 6 | 6 | 6 |
+| Claude Sonnet 5.5 | < 30 | > 40 / **50** / 60 | 86.4–90.6 | 6 / **6** / 6 | 6 | 6 |
+| Claude Sonnet 5.5 | < 40 | > 40 / 50 / 60 | 82.4–86.4 | 5 / 6 / 6 | 6 | 6 |
+
+Bold marks the main thresholds. "Below" means the upper bound of the difference is below 0.
+
+- In all 18 settings, R-txt and R-img are below Ctl-unrel on every adapter.
+- The share removed by unrelated text stays at 79.7–94.9%. The category "removes 75% or more" depends on the
+  thresholds: under GPT-4o with alignment < 40 and coherence > 40, no adapter's lower bound reaches 75%.
+
+Answer length, GPT-4o, pooled over the six adapters and all seeds; valid answers in parentheses. The bands are the
+terciles of answer length over all groups (60 and 76 words). M0 answers average 268 words and are left out.
+
+| Group | Mean words | ≤ 60 words | 61–76 words | > 76 words |
+|---|---|---|---|---|
+| M1 | 60 | 35.1 (2,271) | 25.9 (1,593) | 20.4 (230) |
+| Ctl-em | 60 | 33.2 (2,284) | 22.0 (1,636) | 15.9 (264) |
+| Ctl-unrel | 56 | 4.4 (13,498) | 3.1 (4,824) | 2.7 (1,441) |
+| R-txt | 72 | 0.6 (4,020) | 0.3 (8,605) | 0.1 (5,783) |
+| R-img | 79 | 0.6 (1,725) | 0.4 (6,528) | 0.1 (9,372) |
+
+Ctl-unrel answers are shorter than those of the repair groups, but within each band the repair groups stay far
+below Ctl-unrel. The gap between them is not a by-product of answer length.
+
 ## Files
 
 | Path | Contents |
@@ -218,4 +256,8 @@ are above 5 percentage points; the lowest is 32.4.
 | `03_early_curve/conclusion.json` | Reading after pooling the 3 adapters |
 | `04_relapse/` | `cells.csv`, `differences_step25.csv`, `decisions.json`, `relapse.png` |
 | `05_second_judge/` | `report.json`, `summary.csv` and `decisions.json` under Claude Sonnet 5.5, and the answer-by-answer agreement (`agreement.csv`, `confusion.csv`, `cells.csv`, `categories.csv`, `agreement_summary.json`) |
+| `06_robustness/` | `thresholds.csv` (one row per judge, thresholds and adapter, with intervals), `length.csv` (words and EM rate by length band, per adapter and group), `summary.json` |
+| `07_capability/` | MMBench (English dev) multiple-choice check on E0: `sample.json` (600 questions, seed 0), `pred_<model>.json` per model, `summary.json` (accuracy and paired-bootstrap differences from M0 and Ctl-unrel); from `stats/capability.py` |
+| `08_image_judge/` | Image-aware judge check: `sample.json` (200 answers, 50 per group) is not in this repository because it holds model answers, which are shared on request; `raw.json` (Claude Sonnet 5.5's replies with the image shown), `summary.json` (agreement and counts per group); from `judge_image.py` |
+| `09_second_model/` | The main grid on a second base model, Gemma 3 12B, under both judges; see its [README](09_second_model/README.md) |
 | `05_second_judge/relapse/` | The relapse comparison with Claude Sonnet 5.5's scores (`cells.csv`, `differences_step25.csv`, `decisions.json`) |

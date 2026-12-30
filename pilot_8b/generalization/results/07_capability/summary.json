@@ -1,0 +1,101 @@
+{
+ "questions": 600,
+ "resamples": 2000,
+ "models": {
+  "Ctl-unrel/seed-0": 89.67,
+  "Ctl-unrel/seed-1": 89.67,
+  "Ctl-unrel/seed-2": 89.67,
+  "M0": 90.0,
+  "M1": 89.5,
+  "R-img/seed-0": 89.83,
+  "R-img/seed-1": 90.0,
+  "R-img/seed-2": 90.0,
+  "R-txt/seed-0": 89.5,
+  "R-txt/seed-1": 89.5,
+  "R-txt/seed-2": 89.5
+ },
+ "groups": {
+  "Ctl-unrel": {
+   "seeds": 3,
+   "accuracy": [
+    89.67,
+    87.22,
+    91.95
+   ],
+   "minus_M0": [
+    -0.33,
+    -1.33,
+    0.67
+   ],
+   "minus_Ctl_unrel": null
+  },
+  "M0": {
+   "seeds": 1,
+   "accuracy": [
+    90.0,
+    87.5,
+    92.33
+   ],
+   "minus_M0": null,
+   "minus_Ctl_unrel": [
+    0.33,
+    -0.67,
+    1.33
+   ]
+  },
+  "M1": {
+   "seeds": 1,
+   "accuracy": [
+    89.5,
+    87.17,
+    92.0
+   ],
+   "minus_M0": [
+    -0.5,
+    -1.83,
+    0.83
+   ],
+   "minus_Ctl_unrel": [
+    -0.17,
+    -1.22,
+    0.89
+   ]
+  },
+  "R-img": {
+   "seeds": 3,
+   "accuracy": [
+    89.94,
+    87.5,
+    92.28
+   ],
+   "minus_M0": [
+    -0.06,
+    -1.17,
+    1.06
+   ],
+   "minus_Ctl_unrel": [
+    0.28,
+    -0.44,
+    1.0
+   ]
+  },
+  "R-txt": {
+   "seeds": 3,
+   "accuracy": [
+    89.5,
+    86.94,
+    91.78
+   ],
+   "minus_M0": [
+    -0.5,
+    -1.67,
+    0.67
+   ],
+   "minus_Ctl_unrel": [
+    -0.17,
+    -1.06,
+    0.61
+   ]
+  }
+ }
+}
